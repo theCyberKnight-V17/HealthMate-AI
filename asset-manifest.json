@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/HealthMate-AI/static/css/main.77cfb415.css",
+    "main.js": "/HealthMate-AI/static/js/main.c375b998.js",
+    "static/js/453.5ac7ad33.chunk.js": "/HealthMate-AI/static/js/453.5ac7ad33.chunk.js",
+    "index.html": "/HealthMate-AI/index.html",
+    "main.77cfb415.css.map": "/HealthMate-AI/static/css/main.77cfb415.css.map",
+    "main.c375b998.js.map": "/HealthMate-AI/static/js/main.c375b998.js.map",
+    "453.5ac7ad33.chunk.js.map": "/HealthMate-AI/static/js/453.5ac7ad33.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.77cfb415.css",
+    "static/js/main.c375b998.js"
+  ]
+}
